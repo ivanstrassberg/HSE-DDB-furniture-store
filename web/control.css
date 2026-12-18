@@ -1,0 +1,244 @@
+main {
+  padding-bottom: 32px;
+}
+a {
+  color: #185346;
+  font-weight: 600;
+  text-underline-offset: 4px;
+}
+.quad {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.quad section {
+  padding: 18px 20px;
+}
+.quad .row {
+  justify-content: space-between;
+  font-size: 14px;
+}
+.quad button {
+  font-size: 13px;
+  padding: 7px 10px;
+}
+.quad strong {
+  font: 32px Georgia;
+  margin-right: 8px;
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 20px;
+  font-size: 12px;
+  background: #e6f3eb;
+  padding: 4px 10px;
+  color: #15553e;
+  font-weight: 600;
+}
+.pill:before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.bad {
+  background: #ffeadc;
+  color: #943611;
+}
+#trace div {
+  border-left: 3px solid #347364;
+  padding-left: 13px;
+}
+#trace .none {
+  border-color: #d6d9d5;
+  color: #68746f;
+}
+#trace b {
+  display: block;
+}
+#trace {
+  margin: 18px 0 2px;
+}
+#notice:not(:empty) {
+  margin-bottom: 13px;
+}
+#history {
+  padding-block: 17px;
+}
+#history select {
+  padding-block: 7px;
+}
+#parts {
+  font-size: 14px;
+}
+#parts > div:first-child {
+  height: 12px;
+  display: flex;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #eee;
+}
+#parts > div + div {
+  margin-top: 7px;
+}
+#parts span:first-child {
+  background: #286852;
+}
+#parts span + span {
+  background: #df925d;
+}
+#parts b:first-of-type {
+  color: #205947;
+}
+#parts b + b {
+  color: #9e4c15;
+}
+#subs > div,
+#log > div,
+#focus > p {
+  padding: 11px 0;
+  border-top: 1px solid #ecece7;
+}
+#subs > div {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 14px;
+  align-items: center;
+  font-size: 14px;
+}
+#subs code {
+  color: #5d6e65;
+}
+#log small,
+#focus small {
+  display: block;
+  margin-top: 3px;
+}
+#log {
+  max-height: 520px;
+  overflow: auto;
+}
+.eyebrow {
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 700;
+  color: #8f4b29;
+}
+.banner {
+  background: #183c34;
+  color: white;
+}
+progress {
+  display: block;
+  width: 100%;
+  height: 9px;
+  accent-color: #ffa873;
+}
+progress::-webkit-progress-bar {
+  background: #44675c;
+  border-radius: 5px;
+}
+progress::-webkit-progress-value {
+  background: #ffa873;
+  border-radius: 5px;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+#labMatrix,
+#matrix {
+  overflow: auto;
+}
+#labMatrix table,
+#matrix table {
+  margin: 0;
+  width: 100%;
+}
+#log b {
+  color: #185346;
+}
+#log small,
+#subs small {
+  font-size: 14px;
+}
+#error:empty {
+  display: none;
+}
+@media (max-width: 980px) {
+  .quad {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 570px) {
+  #nodes {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  #trace {
+    gap: 10px;
+    font-size: 14px;
+  }
+  #subs > div {
+    grid-template-columns: 1fr auto;
+  }
+  #subs code {
+    display: none;
+  }
+  header nav a.panel {
+    margin-left: 0;
+  }
+  #history select {
+    max-width: 100%;
+  }
+  #parts {
+    font-size: 12px;
+  }
+}
+#nodes h3 {
+  font-size: 15px;
+}
+#nodes .between {
+  gap: 4px;
+}
+#nodes section {
+  padding: 18px 16px;
+}
+#nodes .pill {
+  padding: 4px 8px;
+}
+#nodes section > .row {
+  margin-top: auto;
+}
+#nodes section {
+  display: flex;
+  flex-direction: column;
+}
+#nodes section p {
+  margin-bottom: 13px;
+}
+#logout {
+  background: transparent;
+  color: white;
+  border: 1px solid #769287;
+}
+#result {
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+#copies {
+  overflow: auto;
+}
+#copies .pill {
+  font-size: 11px;
+}
+#history .row {
+  margin-top: 19px;
+}

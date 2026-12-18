@@ -1,0 +1,10 @@
+ALTER TABLE выпуск ADD UNIQUE(заказ,цех);
+ALTER TABLE задания ADD COLUMN цех int NOT NULL, ADD FOREIGN KEY (заказ,цех) REFERENCES выпуск(заказ,цех);
+ALTER TABLE спецификации ADD COLUMN цех int NOT NULL, ADD FOREIGN KEY (заказ,цех) REFERENCES выпуск(заказ,цех);
+ALTER TABLE итог_выпуска ADD COLUMN цех int NOT NULL, ADD FOREIGN KEY (заказ,цех) REFERENCES выпуск(заказ,цех);
+ALTER TABLE запрос_сверки ADD COLUMN цех int NOT NULL, ADD FOREIGN KEY (заказ,цех) REFERENCES выпуск(заказ,цех);
+ALTER TABLE выпуск REPLICA IDENTITY FULL;
+ALTER TABLE задания REPLICA IDENTITY FULL;
+ALTER TABLE спецификации REPLICA IDENTITY FULL;
+ALTER TABLE итог_выпуска REPLICA IDENTITY FULL;
+ALTER TABLE запрос_сверки REPLICA IDENTITY FULL;

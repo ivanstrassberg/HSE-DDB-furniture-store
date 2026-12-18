@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Форма · Вход</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <link rel="stylesheet" href="/static/portal.css" />
+    <script defer src="/static/login.js"></script>
+  </head>
+  <body class="welcome">
+    <main class="entry">
+      <div class="studio">
+        <div class="wordmark">Форма<span>.</span></div>
+        <div class="intro">
+          <small>МЕБЕЛЬНАЯ МАСТЕРСКАЯ</small>
+          <h1>Мебель по вашим<br />размерам</h1>
+        </div>
+        <img
+          src="/static/studio.svg"
+          alt="Деревянный комод, настольная лампа и ваза на фоне картины"
+        />
+      </div>
+      <div class="loginbox">
+        <div class="tabs">
+          <button class="sel" id="loginTab">Вход</button
+          ><button id="registerTab">Регистрация</button>
+        </div>
+        <h2 id="heading">Личный кабинет</h2>
+        <p id="lead">Войдите с почтой покупателя или логином сотрудника.</p>
+        <form id="access">
+          <div id="more" hidden>
+            <label
+              >Имя и фамилия<input
+                id="name"
+                autocomplete="name"
+                minlength="2"
+                maxlength="70" /></label
+            ><label
+              >Телефон<input
+                type="tel"
+                id="phone"
+                placeholder="+7 900 000 00 00"
+                minlength="7"
+                maxlength="24"
+                autocomplete="tel"
+            /></label>
+          </div>
+          <label
+            ><span id="who">Почта или логин</span
+            ><input id="login" autocomplete="username" required maxlength="150"
+          /></label>
+          <label
+            >Пароль<input
+              id="password"
+              type="password"
+              autocomplete="current-password"
+              maxlength="128"
+              required
+          /></label>
+          <div role="alert" id="alert"></div>
+          <button class="block primary" id="submit">Войти</button>
+        </form>
+        <p class="fine" id="hint">
+          Для первого заказа создайте аккаунт покупателя.
+        </p>
+      </div>
+    </main>
+  </body>
+</html>

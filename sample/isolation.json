@@ -1,0 +1,647 @@
+{
+  "before": {
+    "site": {
+      "id": "7720444998079631376",
+      "subs": [
+        {
+          "subname": "sub_office_site",
+          "subenabled": true
+        }
+      ],
+      "tables": {
+        "учётные_записи": [
+          1,
+          "f48309b038401b5969614cd8eca20b330de3dad9b16a4c7f7ae3f2af6c28f909"
+        ],
+        "клиенты": [
+          30,
+          "3c639bb39533cc3cd95cf9ed90a70cd6deff8ec83e811f90858b58314a501f84"
+        ],
+        "заказы": [
+          30,
+          "4c4b144bb38621e9b4ef97e6e3400a34cf8590291483c384eb55e714a3a296d3"
+        ],
+        "позиции": [
+          60,
+          "b164420db15daa8ed2b6ec30618bb0e350f02e4afe47e3b58b8e5b0038bd7caf"
+        ],
+        "отправки": [
+          30,
+          "d8da8f5fdf2a0491cbbf11af38d8fe2b0eacd4f35f88457e055dd5a14a501254"
+        ],
+        "обращения": [
+          0,
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "отклики": [
+          0,
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ]
+      }
+    },
+    "office": {
+      "id": "7720445000779886632",
+      "subs": [
+        {
+          "subname": "sub_shop2_office",
+          "subenabled": true
+        },
+        {
+          "subname": "sub_shop_office",
+          "subenabled": true
+        },
+        {
+          "subname": "sub_site_office",
+          "subenabled": true
+        }
+      ],
+      "tables": {
+        "учётные_записи": [
+          3,
+          "3c2c9507d348e9ab2d846fc61861dbd71441a848c8241fc01da5c58898801624"
+        ],
+        "клиенты": [
+          30,
+          "3c639bb39533cc3cd95cf9ed90a70cd6deff8ec83e811f90858b58314a501f84"
+        ],
+        "заказы": [
+          30,
+          "ec18df6abda0b15c2cb60dabce0aa0d50656e2f65de2a674979b608ed6f298b3"
+        ],
+        "позиции": [
+          60,
+          "b164420db15daa8ed2b6ec30618bb0e350f02e4afe47e3b58b8e5b0038bd7caf"
+        ],
+        "отправки": [
+          30,
+          "d8da8f5fdf2a0491cbbf11af38d8fe2b0eacd4f35f88457e055dd5a14a501254"
+        ],
+        "обращения": [
+          0,
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "отклики": [
+          0,
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "платежи": [
+          51,
+          "d2d180844424d1e79790f26c266b3c187464732e7b7cf64658777891755103ee"
+        ],
+        "счета": [
+          54,
+          "1f2a795957b28c438f5fb073d65d8178b8ccd4416dda7913ad386d960abba95f"
+        ],
+        "возвраты": [
+          0,
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "редакции": [
+          30,
+          "4e083484651d2b8f9f5e58e4845146cdc2ec5e6af9ed88977be13eb94d780c92"
+        ],
+        "сотрудники": [
+          30,
+          "88fd246af318c6a58a07696c790eb009125bca60e57139c078fae1e318052105"
+        ],
+        "личные_карточки": [
+          30,
+          "f8edac766c50a859496de6866c1c0d5702d44cefb84e2ed9c90add75c7b7a177"
+        ],
+        "модели": [
+          30,
+          "c3eab127265c7b0da3c1ec1e3019884a404670dc13a0f9180db5d879dfc60140"
+        ],
+        "п1": [
+          60,
+          "2c0b21bd1f8beb49ddbdf6e7053736ea9045fd4eab30d68d6bf41a3cb63100ed"
+        ],
+        "п2": [
+          60,
+          "4043c6291871f97365dd3c2b16886b87d9b1f8bd7457858aa9ca28114ab5bafb"
+        ],
+        "выпуск": [
+          27,
+          "4573f97153046b0f56537a458b118f707e73d679a4a53b12f4a71571a36c0c10"
+        ],
+        "задания": [
+          54,
+          "b65b705e23f40e5eaac9545dc0dc77adec6fb3d9ca80a9b1bab3816000279f7a"
+        ],
+        "попытки": [
+          54,
+          "e272541ef2d1509010d922586c94fb8ae1f57deaa9b666c30e59818e65eb1772"
+        ],
+        "этапы": [
+          204,
+          "56591d38f8b37402e9b600d449d962a4d15571ca4faf7cc2f384a9c125229104"
+        ],
+        "спецификации": [
+          54,
+          "109a0137910e74e0dda0ce43a0280dbb34dde07ffb578c8d1f4592c0e1ccd5ef"
+        ]
+      }
+    },
+    "shop": {
+      "id": "7720445003462234176",
+      "subs": [
+        {
+          "subname": "sub_office_shop",
+          "subenabled": true
+        }
+      ],
+      "tables": {
+        "учётные_записи": [
+          1,
+          "e4f4e2dfbde3ad4e1fb35a7344ee6e3755e1d66e28ece0dbe06d51a726c7cf6b"
+        ],
+        "выпуск": [
+          14,
+          "4bb1f4d40d0f0aaa6a0f16986b4eeb032e360c94a1d4f46f973d7475ca8862f3"
+        ],
+        "задания": [
+          28,
+          "ec5cf3c33f22e740a031c6285c90f48abcc8a121c9d4028412dc4ddca75d0e76"
+        ],
+        "попытки": [
+          28,
+          "b2fa999d6fd0a91d658574a3e2b562763adf07dc7537e3d1a79660ec8bfc08b2"
+        ],
+        "этапы": [
+          106,
+          "0f28a2cc69ae07a255659f7c95f3079b6cad1d30afa842b89f0a17ff546adc61"
+        ],
+        "спецификации": [
+          28,
+          "0f42c65bd8515f91ab8885294612bf228c2be46eba8b8cf122f391194ab3dd03"
+        ]
+      }
+    },
+    "shop2": {
+      "id": "7720445005864276056",
+      "subs": [
+        {
+          "subname": "sub_office_shop2",
+          "subenabled": true
+        }
+      ],
+      "tables": {
+        "учётные_записи": [
+          1,
+          "51b5fec1f7a85378247af57260eede61626c0d23fa10f2ada72e07ade5d3fdb3"
+        ],
+        "выпуск": [
+          13,
+          "c6525737ce1124e441d3060098b0a5a0496e3a16789bd3df9dd9554dfed455c1"
+        ],
+        "задания": [
+          26,
+          "a6a79d0612fd1c2aee9631eaa3084509e01411285600e546fb278bc47501b5db"
+        ],
+        "попытки": [
+          26,
+          "1c6b042f0a120e4a2bfc000695bf57c0b00b74dfa8f10bc5ddd3521e3f0e5880"
+        ],
+        "этапы": [
+          98,
+          "c58916e5f2bd1a15e31716b7f9ddb06218b9b69d97edca82f7ce2f21e5610c2e"
+        ],
+        "спецификации": [
+          26,
+          "b65a6f6c26fc29737241dca3abe1cbdb35645306febf36e2d208ace92d019358"
+        ]
+      }
+    }
+  },
+  "after": {
+    "site": {
+      "id": "7720444998079631376",
+      "subs": [
+        {
+          "subname": "sub_office_site",
+          "subenabled": true
+        }
+      ],
+      "tables": {
+        "учётные_записи": [
+          1,
+          "f48309b038401b5969614cd8eca20b330de3dad9b16a4c7f7ae3f2af6c28f909"
+        ],
+        "клиенты": [
+          30,
+          "3c639bb39533cc3cd95cf9ed90a70cd6deff8ec83e811f90858b58314a501f84"
+        ],
+        "заказы": [
+          30,
+          "4c4b144bb38621e9b4ef97e6e3400a34cf8590291483c384eb55e714a3a296d3"
+        ],
+        "позиции": [
+          60,
+          "b164420db15daa8ed2b6ec30618bb0e350f02e4afe47e3b58b8e5b0038bd7caf"
+        ],
+        "отправки": [
+          30,
+          "d8da8f5fdf2a0491cbbf11af38d8fe2b0eacd4f35f88457e055dd5a14a501254"
+        ],
+        "обращения": [
+          0,
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "отклики": [
+          0,
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ]
+      }
+    },
+    "office": {
+      "id": "7720445000779886632",
+      "subs": [
+        {
+          "subname": "sub_shop2_office",
+          "subenabled": true
+        },
+        {
+          "subname": "sub_shop_office",
+          "subenabled": true
+        },
+        {
+          "subname": "sub_site_office",
+          "subenabled": true
+        }
+      ],
+      "tables": {
+        "учётные_записи": [
+          3,
+          "3c2c9507d348e9ab2d846fc61861dbd71441a848c8241fc01da5c58898801624"
+        ],
+        "клиенты": [
+          30,
+          "3c639bb39533cc3cd95cf9ed90a70cd6deff8ec83e811f90858b58314a501f84"
+        ],
+        "заказы": [
+          30,
+          "ec18df6abda0b15c2cb60dabce0aa0d50656e2f65de2a674979b608ed6f298b3"
+        ],
+        "позиции": [
+          60,
+          "b164420db15daa8ed2b6ec30618bb0e350f02e4afe47e3b58b8e5b0038bd7caf"
+        ],
+        "отправки": [
+          30,
+          "d8da8f5fdf2a0491cbbf11af38d8fe2b0eacd4f35f88457e055dd5a14a501254"
+        ],
+        "обращения": [
+          0,
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "отклики": [
+          0,
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "платежи": [
+          51,
+          "d2d180844424d1e79790f26c266b3c187464732e7b7cf64658777891755103ee"
+        ],
+        "счета": [
+          54,
+          "1f2a795957b28c438f5fb073d65d8178b8ccd4416dda7913ad386d960abba95f"
+        ],
+        "возвраты": [
+          0,
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "редакции": [
+          30,
+          "4e083484651d2b8f9f5e58e4845146cdc2ec5e6af9ed88977be13eb94d780c92"
+        ],
+        "сотрудники": [
+          30,
+          "88fd246af318c6a58a07696c790eb009125bca60e57139c078fae1e318052105"
+        ],
+        "личные_карточки": [
+          30,
+          "f8edac766c50a859496de6866c1c0d5702d44cefb84e2ed9c90add75c7b7a177"
+        ],
+        "модели": [
+          30,
+          "c3eab127265c7b0da3c1ec1e3019884a404670dc13a0f9180db5d879dfc60140"
+        ],
+        "п1": [
+          60,
+          "2c0b21bd1f8beb49ddbdf6e7053736ea9045fd4eab30d68d6bf41a3cb63100ed"
+        ],
+        "п2": [
+          60,
+          "4043c6291871f97365dd3c2b16886b87d9b1f8bd7457858aa9ca28114ab5bafb"
+        ],
+        "выпуск": [
+          27,
+          "4573f97153046b0f56537a458b118f707e73d679a4a53b12f4a71571a36c0c10"
+        ],
+        "задания": [
+          54,
+          "b65b705e23f40e5eaac9545dc0dc77adec6fb3d9ca80a9b1bab3816000279f7a"
+        ],
+        "попытки": [
+          54,
+          "e272541ef2d1509010d922586c94fb8ae1f57deaa9b666c30e59818e65eb1772"
+        ],
+        "этапы": [
+          204,
+          "56591d38f8b37402e9b600d449d962a4d15571ca4faf7cc2f384a9c125229104"
+        ],
+        "спецификации": [
+          54,
+          "109a0137910e74e0dda0ce43a0280dbb34dde07ffb578c8d1f4592c0e1ccd5ef"
+        ]
+      }
+    },
+    "shop": {
+      "id": "7720445003462234176",
+      "subs": [
+        {
+          "subname": "sub_office_shop",
+          "subenabled": true
+        }
+      ],
+      "tables": {
+        "учётные_записи": [
+          1,
+          "e4f4e2dfbde3ad4e1fb35a7344ee6e3755e1d66e28ece0dbe06d51a726c7cf6b"
+        ],
+        "выпуск": [
+          14,
+          "4bb1f4d40d0f0aaa6a0f16986b4eeb032e360c94a1d4f46f973d7475ca8862f3"
+        ],
+        "задания": [
+          28,
+          "ec5cf3c33f22e740a031c6285c90f48abcc8a121c9d4028412dc4ddca75d0e76"
+        ],
+        "попытки": [
+          28,
+          "b2fa999d6fd0a91d658574a3e2b562763adf07dc7537e3d1a79660ec8bfc08b2"
+        ],
+        "этапы": [
+          106,
+          "0f28a2cc69ae07a255659f7c95f3079b6cad1d30afa842b89f0a17ff546adc61"
+        ],
+        "спецификации": [
+          28,
+          "0f42c65bd8515f91ab8885294612bf228c2be46eba8b8cf122f391194ab3dd03"
+        ]
+      }
+    },
+    "shop2": {
+      "id": "7720445005864276056",
+      "subs": [
+        {
+          "subname": "sub_office_shop2",
+          "subenabled": true
+        }
+      ],
+      "tables": {
+        "учётные_записи": [
+          1,
+          "51b5fec1f7a85378247af57260eede61626c0d23fa10f2ada72e07ade5d3fdb3"
+        ],
+        "выпуск": [
+          13,
+          "c6525737ce1124e441d3060098b0a5a0496e3a16789bd3df9dd9554dfed455c1"
+        ],
+        "задания": [
+          26,
+          "a6a79d0612fd1c2aee9631eaa3084509e01411285600e546fb278bc47501b5db"
+        ],
+        "попытки": [
+          26,
+          "1c6b042f0a120e4a2bfc000695bf57c0b00b74dfa8f10bc5ddd3521e3f0e5880"
+        ],
+        "этапы": [
+          98,
+          "c58916e5f2bd1a15e31716b7f9ddb06218b9b69d97edca82f7ce2f21e5610c2e"
+        ],
+        "спецификации": [
+          26,
+          "b65a6f6c26fc29737241dca3abe1cbdb35645306febf36e2d208ace92d019358"
+        ]
+      }
+    }
+  },
+  "after_injected_error": {
+    "site": {
+      "id": "7720444998079631376",
+      "subs": [
+        {
+          "subname": "sub_office_site",
+          "subenabled": true
+        }
+      ],
+      "tables": {
+        "учётные_записи": [
+          1,
+          "f48309b038401b5969614cd8eca20b330de3dad9b16a4c7f7ae3f2af6c28f909"
+        ],
+        "клиенты": [
+          30,
+          "3c639bb39533cc3cd95cf9ed90a70cd6deff8ec83e811f90858b58314a501f84"
+        ],
+        "заказы": [
+          30,
+          "4c4b144bb38621e9b4ef97e6e3400a34cf8590291483c384eb55e714a3a296d3"
+        ],
+        "позиции": [
+          60,
+          "b164420db15daa8ed2b6ec30618bb0e350f02e4afe47e3b58b8e5b0038bd7caf"
+        ],
+        "отправки": [
+          30,
+          "d8da8f5fdf2a0491cbbf11af38d8fe2b0eacd4f35f88457e055dd5a14a501254"
+        ],
+        "обращения": [
+          0,
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "отклики": [
+          0,
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ]
+      }
+    },
+    "office": {
+      "id": "7720445000779886632",
+      "subs": [
+        {
+          "subname": "sub_shop2_office",
+          "subenabled": true
+        },
+        {
+          "subname": "sub_shop_office",
+          "subenabled": true
+        },
+        {
+          "subname": "sub_site_office",
+          "subenabled": true
+        }
+      ],
+      "tables": {
+        "учётные_записи": [
+          3,
+          "3c2c9507d348e9ab2d846fc61861dbd71441a848c8241fc01da5c58898801624"
+        ],
+        "клиенты": [
+          30,
+          "3c639bb39533cc3cd95cf9ed90a70cd6deff8ec83e811f90858b58314a501f84"
+        ],
+        "заказы": [
+          30,
+          "ec18df6abda0b15c2cb60dabce0aa0d50656e2f65de2a674979b608ed6f298b3"
+        ],
+        "позиции": [
+          60,
+          "b164420db15daa8ed2b6ec30618bb0e350f02e4afe47e3b58b8e5b0038bd7caf"
+        ],
+        "отправки": [
+          30,
+          "d8da8f5fdf2a0491cbbf11af38d8fe2b0eacd4f35f88457e055dd5a14a501254"
+        ],
+        "обращения": [
+          0,
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "отклики": [
+          0,
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "платежи": [
+          51,
+          "d2d180844424d1e79790f26c266b3c187464732e7b7cf64658777891755103ee"
+        ],
+        "счета": [
+          54,
+          "1f2a795957b28c438f5fb073d65d8178b8ccd4416dda7913ad386d960abba95f"
+        ],
+        "возвраты": [
+          0,
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "редакции": [
+          30,
+          "4e083484651d2b8f9f5e58e4845146cdc2ec5e6af9ed88977be13eb94d780c92"
+        ],
+        "сотрудники": [
+          30,
+          "88fd246af318c6a58a07696c790eb009125bca60e57139c078fae1e318052105"
+        ],
+        "личные_карточки": [
+          30,
+          "f8edac766c50a859496de6866c1c0d5702d44cefb84e2ed9c90add75c7b7a177"
+        ],
+        "модели": [
+          30,
+          "c3eab127265c7b0da3c1ec1e3019884a404670dc13a0f9180db5d879dfc60140"
+        ],
+        "п1": [
+          60,
+          "2c0b21bd1f8beb49ddbdf6e7053736ea9045fd4eab30d68d6bf41a3cb63100ed"
+        ],
+        "п2": [
+          60,
+          "4043c6291871f97365dd3c2b16886b87d9b1f8bd7457858aa9ca28114ab5bafb"
+        ],
+        "выпуск": [
+          27,
+          "4573f97153046b0f56537a458b118f707e73d679a4a53b12f4a71571a36c0c10"
+        ],
+        "задания": [
+          54,
+          "b65b705e23f40e5eaac9545dc0dc77adec6fb3d9ca80a9b1bab3816000279f7a"
+        ],
+        "попытки": [
+          54,
+          "e272541ef2d1509010d922586c94fb8ae1f57deaa9b666c30e59818e65eb1772"
+        ],
+        "этапы": [
+          204,
+          "56591d38f8b37402e9b600d449d962a4d15571ca4faf7cc2f384a9c125229104"
+        ],
+        "спецификации": [
+          54,
+          "109a0137910e74e0dda0ce43a0280dbb34dde07ffb578c8d1f4592c0e1ccd5ef"
+        ]
+      }
+    },
+    "shop": {
+      "id": "7720445003462234176",
+      "subs": [
+        {
+          "subname": "sub_office_shop",
+          "subenabled": true
+        }
+      ],
+      "tables": {
+        "учётные_записи": [
+          1,
+          "e4f4e2dfbde3ad4e1fb35a7344ee6e3755e1d66e28ece0dbe06d51a726c7cf6b"
+        ],
+        "выпуск": [
+          14,
+          "4bb1f4d40d0f0aaa6a0f16986b4eeb032e360c94a1d4f46f973d7475ca8862f3"
+        ],
+        "задания": [
+          28,
+          "ec5cf3c33f22e740a031c6285c90f48abcc8a121c9d4028412dc4ddca75d0e76"
+        ],
+        "попытки": [
+          28,
+          "b2fa999d6fd0a91d658574a3e2b562763adf07dc7537e3d1a79660ec8bfc08b2"
+        ],
+        "этапы": [
+          106,
+          "0f28a2cc69ae07a255659f7c95f3079b6cad1d30afa842b89f0a17ff546adc61"
+        ],
+        "спецификации": [
+          28,
+          "0f42c65bd8515f91ab8885294612bf228c2be46eba8b8cf122f391194ab3dd03"
+        ]
+      }
+    },
+    "shop2": {
+      "id": "7720445005864276056",
+      "subs": [
+        {
+          "subname": "sub_office_shop2",
+          "subenabled": true
+        }
+      ],
+      "tables": {
+        "учётные_записи": [
+          1,
+          "51b5fec1f7a85378247af57260eede61626c0d23fa10f2ada72e07ade5d3fdb3"
+        ],
+        "выпуск": [
+          13,
+          "c6525737ce1124e441d3060098b0a5a0496e3a16789bd3df9dd9554dfed455c1"
+        ],
+        "задания": [
+          26,
+          "a6a79d0612fd1c2aee9631eaa3084509e01411285600e546fb278bc47501b5db"
+        ],
+        "попытки": [
+          26,
+          "1c6b042f0a120e4a2bfc000695bf57c0b00b74dfa8f10bc5ddd3521e3f0e5880"
+        ],
+        "этапы": [
+          98,
+          "c58916e5f2bd1a15e31716b7f9ddb06218b9b69d97edca82f7ce2f21e5610c2e"
+        ],
+        "спецификации": [
+          26,
+          "b65a6f6c26fc29737241dca3abe1cbdb35645306febf36e2d208ace92d019358"
+        ]
+      }
+    }
+  },
+  "temporary_directories_left": 0,
+  "graceful_shutdown_clean": true,
+  "disconnected_workshop_recovered": true
+}

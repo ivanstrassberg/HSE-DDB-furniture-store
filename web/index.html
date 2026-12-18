@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Форма · Мебель на заказ</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <link rel="stylesheet" href="/static/portal.css" />
+    <script defer src="/static/session.js"></script>
+    <link rel="stylesheet" href="/static/features.css" />
+    <script defer src="/static/features.js"></script>
+    <script defer src="/static/manage.js"></script>
+    <script defer src="/static/screen.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong>Форма<span>.</span></strong>
+        <div id="nav"></div>
+        <div id="person"></div>
+        <button id="logout">Выйти</button>
+      </nav>
+    </header>
+    <main>
+      <div class="top">
+        <div>
+          <small id="node"></small>
+          <h1 id="title"></h1>
+        </div>
+        <div class="row" id="actions"></div>
+      </div>
+      <div id="msg" role="status"></div>
+      <div id="screen"></div>
+    </main>
+  </body>
+</html>

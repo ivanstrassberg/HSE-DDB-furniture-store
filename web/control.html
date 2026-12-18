@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Форма · Узлы РБД</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <link rel="stylesheet" href="/static/control.css" />
+    <script defer src="/static/session.js"></script>
+    <script defer src="/static/control.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong>Форма<span>.</span></strong>
+        <div id="nav">
+          <button class="active" id="liveBtn">Узлы РБД</button
+          ><button id="labBtn">Проверки</button>
+        </div>
+        <a class="panel" href="/admin">К администрированию →</a
+        ><button id="logout">Выйти</button>
+      </nav>
+    </header>
+    <main>
+      <div id="live">
+        <div class="top">
+          <div>
+            <small id="node">Демонстрационная панель / PostgreSQL</small>
+            <h1>Узлы и репликация</h1>
+          </div>
+          <div class="row">
+            <small id="asof"></small><button id="refresh">Обновить</button
+            ><button id="testLink" class="primary">Проверить систему →</button>
+          </div>
+        </div>
+        <p role="status" id="notice">Подключение к узлам…</p>
+        <div id="nodes" class="quad"></div>
+        <section id="history">
+          <div class="between">
+            <h2>Маршрут заказа</h2>
+            <select aria-label="Заказ" id="order"></select>
+          </div>
+          <div class="quad" id="trace"></div>
+          <div class="row">
+            <button id="audit">Сверить заказ · З1–З3</button
+            ><span id="result" role="status"></span>
+          </div>
+        </section>
+        <div class="grid">
+          <section>
+            <div class="between">
+              <h2>Фрагментация по цехам</h2>
+              <span id="diff"></span>
+            </div>
+            <div id="parts"></div>
+            <div id="matrix"></div>
+            <p class="meta" id="vertical"></p>
+          </section>
+          <div>
+            <section>
+              <div class="between">
+                <h2>Подписки</h2>
+                <b id="active"></b>
+              </div>
+              <div id="subs"></div>
+              <p id="topology"></p>
+              <p id="pending" class="meta"></p>
+              <p class="meta">
+                LSN показывает позицию в журнале источника. Наличие процесса ещё
+                не гарантирует доставку всех строк.
+              </p>
+            </section>
+            <section>
+              <h2>Репликация сайта и ЦО</h2>
+              <div id="copies"></div>
+              <p id="applied"></p>
+              <p class="meta">
+                Сравниваем число строк и контрольные суммы содержимого. При
+                задержке система повторит сверку.
+              </p>
+            </section>
+          </div>
+        </div>
+        <p class="meta">
+          «Обработать» запускает один цикл локальной обработки входящих записей.
+          PostgreSQL переносит изменения асинхронно. При расхождениях обновите
+          данные после доставки.
+        </p>
+      </div>
+      <div id="lab" hidden>
+        <div class="top">
+          <div>
+            <small class="eyebrow">Администратор / Отдельный стенд</small>
+            <h1>Проверка распределённой БД</h1>
+          </div>
+          <button id="run" class="primary" disabled>
+            Запустить 60 проверок
+          </button>
+        </div>
+        <section class="banner">
+          <h2 id="score">Четыре временные базы</h2>
+          <p id="explain">
+            Проверим оплату, остановку узлов, задержку доставки и разделение
+            заказов между цехами. После прогона временные базы будут удалены.
+          </p>
+          <progress id="progress" max="60" value="0"></progress>
+          <p id="error" role="status"></p>
+        </section>
+        <div class="grid">
+          <section>
+            <div class="between">
+              <h2>Журнал проверок</h2>
+              <a id="download" href="/ops/result" hidden>Скачать JSON ↓</a>
+            </div>
+            <div id="log"></div>
+          </section>
+          <div>
+            <section>
+              <h2>Фрагменты на стенде</h2>
+              <div id="labMatrix">Результаты появятся после завершения.</div>
+            </section>
+            <section>
+              <h2>Что проверяем</h2>
+              <div id="focus"></div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

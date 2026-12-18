@@ -1,0 +1,10 @@
+.clusters
+.venv
+evidence
+docs
+__pycache__
+*.zip
+runs
+.env
+sample
+.ruff_cache

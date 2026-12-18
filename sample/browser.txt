@@ -1,0 +1,1 @@
+PASS | c4f1cebf-fdb4-4e43-a4fe-35a5f6623a14 | login + registration | 1520 to 1540 mm | shop 2 | 32000 + 2 x 9000 | 8000 + 9500 + 32500 | individual units, pause, 2 attempts for chair 1, 18 events | Z1-Z4 OK | catalog edit OK
